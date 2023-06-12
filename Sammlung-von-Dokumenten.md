@@ -1,6 +1,4 @@
-## Aufzeichnungen:
-
-### Tag 1
+## Tag 1
 
 * Aufzeichnungen
   * [Part 1](https://iwkoeln-my.sharepoint.com/:v:/g/personal/mai_iwkoeln_de/Ef7WCJFWAPBKqVqMxpMpOM4BTjIb8e3HiCDBvbNbYpQiig?e=NVYUS9)
